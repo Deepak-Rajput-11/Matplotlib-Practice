@@ -9,11 +9,19 @@ A practical journey of learning Matplotlib for Python data visualization, coveri
 **File:** `day01_introduction_line_plot.py`
 
 - Introduction to Matplotlib and pyplot.
-- Creating basic line plots using `plt.plot()`.
-- Customizing lines with colors, markers, line styles, and width.
+- Creating and customizing line plots.
 - Adding titles and axis labels.
-- Plotting multiple datasets on one graph.
+- Plotting multiple datasets.
 - Adding legends and grid lines.
+
+### Day 2 — Bar Charts
+
+**File:** `day02_bar_charts.py`
+
+- Creating vertical bar charts using `plt.bar()`.
+- Customizing bars with colors, width, and borders.
+- Displaying values using `plt.bar_label()`.
+- Creating horizontal bar charts using `plt.barh()`.
 
 ## Technologies Used
 
