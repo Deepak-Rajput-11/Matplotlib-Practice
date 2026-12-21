@@ -23,6 +23,22 @@ A practical journey of learning Matplotlib for Python data visualization, coveri
 - Displaying values using `plt.bar_label()`.
 - Creating horizontal bar charts using `plt.barh()`.
 
+### Day 3 — Histograms
+
+**File:** `day03_histograms.py`
+
+**Topics Covered:**
+
+- Creating histograms using `plt.hist()`
+- Understanding bins and intervals
+- How frequency is calculated
+- Customizing histogram appearance
+- `histtype` — Different histogram styles
+- `density` — Probability density
+- `cumulative` — Cumulative frequency and probability
+- `range` — Setting the data range
+- `alpha` — Controlling transparency
+
 ## Technologies Used
 
 - Python
