@@ -39,6 +39,20 @@ A practical journey of learning Matplotlib for Python data visualization, coveri
 - `range` — Setting the data range
 - `alpha` — Controlling transparency
 
+### Day 4 — Scatter Plots
+
+**File:** `day04_scatter_plots.py`
+
+**Topics Covered:**
+
+- Creating scatter plots using `plt.scatter()`
+- Understanding X and Y data pairs
+- Marker size, colour, and shape
+- Marker borders using `edgecolors` and `linewidths`
+- Transparency using `alpha`
+- Dataset labels and legends
+- Comparing multiple datasets
+
 ## Technologies Used
 
 - Python
