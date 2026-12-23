@@ -53,6 +53,20 @@ A practical journey of learning Matplotlib for Python data visualization, coveri
 - Dataset labels and legends
 - Comparing multiple datasets
 
+### Day 5 — Pie Charts
+
+**File:** `day05_pie_charts.py`
+
+**Topics Covered:**
+
+- Creating pie charts using `plt.pie()`
+- Displaying category labels using `labels`
+- Showing percentages using `autopct`
+- Rotating charts using `startangle`
+- Highlighting slices using `explode`
+- Adding shadows using `shadow`
+- Customizing slice colours using `colors`
+
 ## Technologies Used
 
 - Python
