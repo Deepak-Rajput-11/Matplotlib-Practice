@@ -67,6 +67,22 @@ A practical journey of learning Matplotlib for Python data visualization, coveri
 - Adding shadows using `shadow`
 - Customizing slice colours using `colors`
 
+### Day 6 — Subplots
+
+**File:** `day06_subplots.py`
+
+**Topics Covered:**
+
+- Creating multiple charts using `plt.subplots()`
+- Understanding `fig` and `axes`
+- Accessing individual subplots using `axes[index]`
+- Creating different chart types in one figure
+- Customizing individual subplot titles and axis labels
+- Arranging charts using rows and columns
+- Controlling figure size using `figsize`
+- Sharing axes using `sharex` and `sharey`
+- Adjusting spacing using `plt.tight_layout()`
+
 ## Technologies Used
 
 - Python
