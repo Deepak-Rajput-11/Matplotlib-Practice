@@ -59,3 +59,11 @@ plt.xlabel("Subjects")
 plt.ylabel("Marks")
 
 plt.show()
+
+
+# plt.bar(x, height) creates a vertical bar chart.
+# plt.barh() creates a horizontal bar chart.
+# color, width and edgecolor customize the appearance of bars.
+# plt.bar() returns a Bar Container that can be stored in a variable.
+# plt.bar_label(bars) displays the exact values on top of the bars.
+# Bar charts are useful for comparing values across different categories.

@@ -74,3 +74,12 @@ plt.pie(
 plt.title("Monthly Expenses Distribution")
 
 plt.show()
+
+# plt.pie() creates a pie chart using numerical values.
+# labels assigns category names to each slice.
+# autopct displays the percentage of each slice.
+# startangle rotates the pie chart to change its starting direction.
+# explode separates selected slices from the pie chart.
+# shadow=True adds a shadow behind the pie chart.
+# colors assigns different colours to individual slices.
+# Pie charts help show how different categories contribute to a total.
